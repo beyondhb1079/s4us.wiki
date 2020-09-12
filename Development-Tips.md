@@ -14,3 +14,19 @@ npx npm-merge-driver install \
 That's all. The merge driver will automagically fix merge conflicts for the lock file.
 
 **Note**: You only need to run this once per place you have the repo cloned.
+
+## Auto-run VS Code in Cloud Shell on VM creation
+
+### Prerequisites: Installation
+Run the following to install `code-server` locally:
+```sh
+curl -fsSL https://code-server.dev/install.sh | sh -s -- --method=standalone
+```
+
+### Auto-start `code-server`
+Run the following in your shell to auto-start `code-server`:
+```sh
+echo "$HOME/.local/bin/code-server --auth none --extensions-dir $HOME/.local/share/code-server/extensions --user-data-dir $HOME/.local/share/code-server & disown" >> .customize_environment
+```
+
+Try restarting your VM (Triple dot menu -> Restart), wait for the VM to boot, then preview port 8080 again and you should see it running!
