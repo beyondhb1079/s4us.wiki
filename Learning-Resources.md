@@ -65,3 +65,31 @@ Familiarity with [React](#react)
 2. Play with the [Examples](https://reactrouter.com/web/example/basic) to solidify your understanding
 
 Additionally refer to the [API Reference](https://reactrouter.com/web/api) docs as you work with React Router.
+
+## Material Design
+
+https://material.io/
+
+## Material UI
+
+https://material-ui.com/
+
+## TypeScript
+
+https://www.typescriptlang.org/
+
+## Testing Libary
+
+https://testing-library.com/
+
+## Firestore
+
+https://firebase.google.com/docs/firestore
+
+## Firebase Auth
+
+https://firebase.google.com/docs/auth
+
+## Firebase Hosting
+
+https://firebase.google.com/docs/hosting
