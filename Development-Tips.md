@@ -11,11 +11,18 @@ npx npm-merge-driver install \
     --files yarn.lock
 ```
 
-That's all. The merge driver will automagically fix merge conflicts for the lock file.
+That's all. The merge driver will _automagically_ fix merge conflicts for the lock file.
 
-**Note**: You only need to run this once per place you have the repo cloned.
+**Note**: You only need to run this once per repo clone.
 
-## Auto-run VS Code in Cloud Shell on VM creation
+## Recommended VS Code extensions
+
+- [ESLint](https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint) shows lint issues in your editor.
+- [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode) autoformats your files according to our config. Be sure to set it as your default formatter (at least for the repo folder/workspace).
+
+## Cloud Shell: Auto-running VS Code on VM creation
+
+Note: It's preferred you develop on your local machine instead as you may quickly run out of space on Cloud Shell.
 
 ### Prerequisites: Installation
 Run the following to install `code-server` locally:
