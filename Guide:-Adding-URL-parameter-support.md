@@ -18,7 +18,7 @@ For the easiest debugging experience, you should familiarize yourself with these
 ## Common functions
 
 Most setting/clearing/pruning of query params will look the same. Consider reusing
-these functions (or defining them in `lib/queryParams.js` if no one has yet):
+these functions in the pages you need them:
 
 ### setParam
 Generically sets the given URL parameter `key` to the given `val`. Creates a history entry.
