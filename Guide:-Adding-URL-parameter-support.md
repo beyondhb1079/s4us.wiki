@@ -1,7 +1,7 @@
 Many of our tasks involve supporting URL query parameters by setting and using them. This helps create unique, shareable URLs for the same page, particularly ones with sorting and filtering options.
 
 ## Libraries
-For the easiest debugging experience, you should familiarize yourself with these libraries and functions:
+For the best coding and debugging experience, you should familiarize yourself with these libraries and functions:
 - [React Router](https://reactrouter.com/web/), especially:
   - the `useHistory` and `useLocation` [hooks](https://reactrouter.com/web/api/Hooks)
   - the [`history`](https://reactrouter.com/web/api/history) and [`location`](https://reactrouter.com/web/api/location) objects
