@@ -24,7 +24,7 @@ these functions in the pages you need them:
 Generically sets the given URL parameter `key` to the given `val`. Creates a history entry.
 
 ```js
-const setParam(key, val) => {
+const setParam = (key, val) => {
   history.push({
     search: queryString.stringify({...params, [key]: val})
   });
@@ -35,7 +35,7 @@ const setParam(key, val) => {
 Generically clears the given URL parameter `key` to the given `val`. Creates a history entry.
 
 ```js
-const clearParam(key) => {
+const clearParam = (key) => {
   delete params[key];
   history.push({search: queryString.stringify(params)});
 }
@@ -45,7 +45,7 @@ const clearParam(key) => {
 Generically clears the given URL parameter `key` to the given `val`. Replaces the current history entry.
 
 ```js
-const pruneParam(key) => {
+const pruneParam = (key) => {
   delete params[key];
   history.replace({search: queryString.stringify(params)});
 }
