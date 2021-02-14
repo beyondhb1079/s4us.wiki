@@ -35,7 +35,7 @@ const setParam(key, val) => {
 Generically clears the given URL parameter `key` to the given `val`. Creates a history entry.
 
 ```js
-const clearParam(key, prune = false) => {
+const clearParam(key) => {
   delete params[key];
   history.push({search: queryString.stringify(params)});
 }
