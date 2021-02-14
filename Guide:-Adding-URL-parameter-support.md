@@ -74,9 +74,9 @@ const selectedIndex = params.selectedIndex;
 
 const onSelectItem = (index) => {
   if (index === selectedIndex) {
-    clearParams('selectedIndex');
+    clearParam('selectedIndex');
   } else {
-    setParams('selectedIndex', index);
+    setParam('selectedIndex', index);
   }
 }
 ```
