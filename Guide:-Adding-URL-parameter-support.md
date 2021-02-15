@@ -81,5 +81,15 @@ const onSelectItem = (index) => {
 }
 ```
 
-5. Use the parameter key/value and its updater function wherever needed.
+5. Use the parameter key/value and its updater function wherever needed. You will likely need to define wrapper functions around them if it doesn't make sense for a child component to understand query parameters. E.g. 
+
+```jsx
+const setFoo = (e) => setParam('foo', e.target.value);
+
+return (
+  {/* ... */}
+    <Dropdown onChange={setFoo}>
+  {/* ... */}
+)
+```
 
