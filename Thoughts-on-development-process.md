@@ -10,9 +10,18 @@ Some thoughts that have come to mind:
   - Perhaps there are opportunities to refactor common test functionality.
 - Requiring tests for new components and new code branches.
 - Import statement format. E.g. we could do any of these formats
-  - `import * as Mui from '@mui/material'`;
-  - `import { Button, Link, ... } from '@mui/material';`
-  - `import Button from '@mui/material/Button'`;
+  - ```jsx
+    import * as Mui from '@mui/material';
+    const Component = () => (<Mui.Button .../>);
+    ```
+  - ```jsx
+    import { Button, Link, ... } from '@mui/material';
+    const Component = () => (<Button .../>);
+    ```
+  - ```jsx
+    import Button from '@mui/material/Button';
+    const Component = () => (<Button .../>);
+    ```
 - Import statement order. We usually import from `React` at the top, but what about the other packages? We could also separate them into groups too separated by a blank line.
 - We could be better about documenting exported names. This would help the developer use them in other places.
 - In weird edge cases, we should provide links pointing to documentation that helps explain why the quirk is needed.
