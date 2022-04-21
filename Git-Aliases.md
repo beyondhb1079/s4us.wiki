@@ -13,7 +13,7 @@ git config --global alias.st status
 This alias shows how all the Git commits are related in a graph form.
 
 ```sh
-git config alias.viz 'log --graph --oneline --decorate --all'
+git config --global alias.viz 'log --graph --oneline --decorate --all'
 ```
 
 ![image](https://user-images.githubusercontent.com/8023233/138984226-3ff43733-ff8e-4d06-b0d3-be1f99d73aab.png)
@@ -25,6 +25,6 @@ This alias is similar to `git viz` except that:
 - The commits present in both `main` and your current branch are excluded.
 
 ```sh
-git config alias.xl "log --graph --decorate  --pretty='format:%C(auto)%h %an%d%n%s' --all --ancestry-path main... --boundary"
+git config --global alias.xl "log --graph --decorate  --pretty='format:%C(auto)%h %an%d%n%s' --all --ancestry-path main... --boundary"
 ```
 ![image](https://user-images.githubusercontent.com/8023233/138984546-23cbe39e-8937-48f1-bc55-078f012e7b2e.png)
