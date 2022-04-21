@@ -2,9 +2,9 @@ Git aliases are a great way to speed up your Git productivity by aliasing existi
 
 ## Aliases to save a few keystrokes
 ```sh
-git config alias.br branch
-git config alias.co checkout
-git config alias.st status
+git config --global alias.br branch
+git config --global alias.co checkout
+git config --global alias.st status
 ```
 
 ## Aliases for visualizing Git tree
